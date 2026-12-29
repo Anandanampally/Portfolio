@@ -15,9 +15,9 @@ export default function About() {
             applications.
           </p>
           <p>
-            From 2022 that has meant Mediaocean’s enterprise media planning and
-            buying products, first through QBurst and now as a Mediaocean
-            employee.
+            From 2022 ANAND that has meant Mediaocean’s enterprise media
+            planning and buying products, first through QBurst and now as a
+            Mediaocean employee.
           </p>
           <p>
             What keeps me interested is the hard middle of enterprise UI:
